@@ -1,0 +1,21 @@
+#first { color:#12E519}
+#second { color:#6A63D4}
+.div-group {
+    background: #239BDE;
+}
+
+body {
+    background: linear-gradient(skyblue, darkblue);
+    min-height: 100vh;
+}
+.div-group {
+background:#239BDE
+}
+body {
+    background: linear-gradient(skyblue, darkblue);
+    min-height: 100vh;
+}
+<button onclick="clickbutton()" style="background-color: blue; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">
+    click me
+</button>
+<script src="./script.js"></script>
